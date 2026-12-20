@@ -1,0 +1,15 @@
+[
+  {
+    "id": "post-001",
+    "slug": "cms-handoff-lag",
+    "route": "/insights/cms-handoff-lag/",
+    "url": "https://deepakkondappa.codes/insights/cms-handoff-lag",
+    "status": "approved",
+    "title": "Fixing the CMS Handoff Lag",
+    "summary": "An architectural approach to aligning product management, engineering, and content authoring to eliminate deployment bottlenecks.",
+    "tag": "STRUCTURAL LOGIC",
+    "pillar": "STRUCTURAL LOGIC",
+    "date": "2026-11-26",
+    "scheduled_date": "2026-11-26"
+  }
+]
